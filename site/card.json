@@ -1,0 +1,28 @@
+{
+  "slug": "kenya-public-figures-reconciliation",
+  "track": "reconciliation",
+  "market": "Kenya",
+  "skills": [
+    "disclosure reconciliation",
+    "exception reporting",
+    "ground-truth validation design",
+    "Python ETL",
+    "SQL",
+    "Excel formulas",
+    "PDF extraction"
+  ],
+  "tools": [
+    "Python",
+    "pandas",
+    "openpyxl",
+    "SQLite",
+    "pdfplumber",
+    "pytest"
+  ],
+  "summary": "Compares 25 figures that Kenyan public bodies publish more than once: 135 comparisons, 77 beyond a stated tolerance, 33 with no cause stated.",
+  "hero_figure": 1,
+  "synthetic": false,
+  "restricted_data": true,
+  "updated": "2026-12-15",
+  "repo_url": ""
+}
